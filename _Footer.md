@@ -1,0 +1,1 @@
+ESP32 Tailnet Gateway — Mattboxx Edition · [Website](https://mattboxx.github.io/esp32-tailnet-gateway/) · [Download](https://github.com/Mattboxx/esp32-tailnet-gateway/releases/latest) · [Docs](https://github.com/Mattboxx/esp32-tailnet-gateway/blob/Main/docs/README.md) · Community firmware, not affiliated with Tailscale Inc. · MIT License
